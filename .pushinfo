@@ -1,0 +1,8 @@
+{
+  "name": "QurreHub-Dashboard",
+  "original_name": "QurreBot-2021",
+  "type": "community-management",
+  "stack": "Discord.js 13, Express, MongoDB, Passport",
+  "year": "2021",
+  "description": "Продвинутый Discord бот для Qurre сообщества с веб-дашбордом"
+}
